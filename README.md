@@ -27,10 +27,15 @@ Depois, acesse `http://localhost:8000`. As tarefas ficam salvas no navegador atu
 
 ```text
 .
+├── .gitignore
 ├── index.html
 ├── style.css
 ├── script.js
 ├── img/
+│   ├── estudo/
+│   │   └── mesa-estudo.jpg
+│   └── foco/
+│       └── ritual-foco.jpg
 ├── README.md
 └── WORKFLOW.md
 ```
@@ -53,4 +58,6 @@ git diff --stat origin/main...HEAD
 git diff --find-renames origin/main...HEAD
 ```
 
-Leia o diff, confira se as imagens referenciadas existem, abra a página no computador e no celular e teste marcar e desmarcar uma tarefa. No fim, rode `git diff --check` para procurar erros simples de espaçamento. Na atividade, a branch da página deve mostrar `index.html`, `style.css`, `script.js` e duas fotos; a branch de manutenção deve mostrar o `.gitignore`, a mudança de pasta das fotos e a pequena alteração de texto.
+Leia o diff, confira se as imagens referenciadas existem, abra a página no computador e no celular e teste marcar e desmarcar uma tarefa. No fim, rode `git diff --check` para procurar erros simples de espaçamento.
+
+Na comparação feita nesta atividade, `maintenance/organizar-imagens` foi comparada com `origin/main`. O diff mostrou um `.gitignore` novo, os tipos de commit atualizados em `WORKFLOW.md`, as duas fotos reconhecidas como renomes para subpastas e uma pequena mudança de texto no rodapé do `index.html`. Use `--find-renames` para conferir que as fotos foram movidas, e não apagadas e adicionadas de novo.
