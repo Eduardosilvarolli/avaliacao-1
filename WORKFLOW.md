@@ -41,6 +41,7 @@ Tipos adicionais definidos pelo time — não são usados como sinônimos dos ti
 - `ui`: alteração de layout, componentes visuais ou comportamento responsivo; use quando o foco principal for a interface, não para uma funcionalidade de dados.
 - `asset`: inclusão, substituição ou reorganização de imagens e outros recursos visuais versionados.
 - `a11y`: melhoria específica de acessibilidade, como nomes acessíveis, foco visível ou navegação por teclado.
+- `content`: pequena alteração de texto que aparece na página; use quando muda a mensagem, sem criar uma funcionalidade nova.
 - `merge`: resolução documentada de uma integração entre branches, especialmente quando há conflito; não use para esconder mudanças de produto que deveriam ter commits próprios.
 
 ## Revisão e integração
