@@ -9,7 +9,7 @@ Um projeto simples para organizar a semana de estudos, acompanhar tarefas e lemb
 
 - Mostra um calendário semanal de estudos.
 - Permite marcar tarefas concluídas e atualizar o progresso.
-- Mostra metas e uma sugestão de foco.
+- Mostra uma meta semanal.
 - Salva as tarefas marcadas no navegador.
 - Se adapta a telas grandes e pequenas.
 
