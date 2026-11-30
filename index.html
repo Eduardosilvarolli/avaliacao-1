@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Uma agenda simples para organizar seus estudos da semana.">
+  <meta name="description" content="Agenda de estudos com calendário, tarefas e metas.">
   <title>Agenda de estudos</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topo">
-    <a class="marca" href="#inicio" aria-label="Agenda de estudos, início">
-      <span class="marca-simbolo">R</span>
-      <span>meu ritmo</span>
+    <a class="marca" href="#inicio" aria-label="Agenda de estudos">
+      <span class="marca-simbolo">A</span>
+      <span>Agenda</span>
     </a>
 
     <nav class="navegacao" aria-label="Navegação principal">
@@ -25,21 +25,14 @@
   <main class="pagina" id="inicio">
     <section class="destaque">
       <div class="destaque-texto">
-        <p class="rotulo">AGENDA DE ESTUDOS</p>
-        <h1>Organize sua semana de estudos <span>com pequenos passos.</span></h1>
-        <p class="texto-intro">Organize seus horários, acompanhe suas tarefas e avance um pouco a cada dia.</p>
-        <a class="botao" href="#tarefas">Ver minhas tarefas</a>
+        <h1>Agenda de estudos</h1>
       </div>
-      <img class="foto-destaque" src="img/estudo/mesa-estudo.jpg" alt="Laptop, livro e plantas sobre uma mesa clara">
+      <img class="foto-destaque" src="img/estudo/mesa-estudo.jpg" alt="Mesa com notebook, livro e plantas">
     </section>
 
     <section class="secao" id="calendario">
       <div class="titulo-secao">
-        <div>
-          <p class="rotulo">PLANEJAMENTO</p>
-          <h2>Calendário da semana</h2>
-        </div>
-        <p class="ajuda">Um passo de cada vez.</p>
+        <h2>Calendário</h2>
       </div>
 
       <div class="calendario-grade">
@@ -47,31 +40,26 @@
           <p class="dia-nome">Segunda</p>
           <p class="dia-horario">08:00</p>
           <p class="dia-materia">Biologia</p>
-          <p class="dia-tipo">Revisão</p>
         </article>
         <article class="dia dia-especial">
           <p class="dia-nome">Terça</p>
           <p class="dia-horario">14:00</p>
           <p class="dia-materia">Matemática</p>
-          <p class="dia-tipo">Exercícios</p>
         </article>
         <article class="dia">
           <p class="dia-nome">Quarta</p>
           <p class="dia-horario">10:00</p>
           <p class="dia-materia">História</p>
-          <p class="dia-tipo">Leitura</p>
         </article>
         <article class="dia">
           <p class="dia-nome">Quinta</p>
           <p class="dia-horario">15:00</p>
           <p class="dia-materia">Física</p>
-          <p class="dia-tipo">Resumo</p>
         </article>
         <article class="dia">
           <p class="dia-nome">Sexta</p>
           <p class="dia-horario">09:00</p>
-          <p class="dia-materia">Revisão geral</p>
-          <p class="dia-tipo">Organização</p>
+          <p class="dia-materia">Revisão</p>
         </article>
       </div>
     </section>
@@ -79,78 +67,43 @@
     <div class="colunas">
       <section class="cartao tarefas" id="tarefas">
         <div class="titulo-secao titulo-cartao">
-          <div>
-            <p class="rotulo">PARA ESTA SEMANA</p>
-            <h2>Minhas tarefas</h2>
-          </div>
-          <span class="etiqueta">4 tarefas</span>
+          <h2>Tarefas</h2>
         </div>
 
         <ul class="lista-tarefas">
           <li class="item-tarefa">
             <input type="checkbox" id="tarefa-biologia">
-            <label for="tarefa-biologia">
-              <span>Revisar o capítulo de Biologia</span>
-              <small>Segunda · 30 minutos</small>
-            </label>
+            <label for="tarefa-biologia"><span>Revisar Biologia</span></label>
           </li>
           <li class="item-tarefa">
             <input type="checkbox" id="tarefa-matematica">
-            <label for="tarefa-matematica">
-              <span>Resolver exercícios de Matemática</span>
-              <small>Terça · 45 minutos</small>
-            </label>
+            <label for="tarefa-matematica"><span>Fazer exercícios de Matemática</span></label>
           </li>
           <li class="item-tarefa">
             <input type="checkbox" id="tarefa-historia">
-            <label for="tarefa-historia">
-              <span>Fazer um resumo de História</span>
-              <small>Quarta · 30 minutos</small>
-            </label>
+            <label for="tarefa-historia"><span>Resumir História</span></label>
           </li>
           <li class="item-tarefa">
             <input type="checkbox" id="tarefa-fisica">
-            <label for="tarefa-fisica">
-              <span>Rever as anotações de Física</span>
-              <small>Quinta · 25 minutos</small>
-            </label>
+            <label for="tarefa-fisica"><span>Revisar Física</span></label>
           </li>
         </ul>
 
         <div class="progresso-texto">
-          <span>Progresso das tarefas</span>
-          <span id="texto-progresso" aria-live="polite">0 de 4 concluídas</span>
+          <span>Tarefas concluídas</span>
+          <span id="texto-progresso" aria-live="polite">0 de 4</span>
         </div>
-        <div class="barra-progresso" role="progressbar" aria-label="Progresso das tarefas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="barra-progresso" role="progressbar" aria-label="Tarefas concluídas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
           <span id="barra-concluida"></span>
         </div>
       </section>
 
-      <aside class="lateral">
-        <section class="cartao metas" id="metas">
-          <p class="rotulo">MINHA META</p>
-          <h2>Estudar 6 horas nesta semana</h2>
-          <p class="texto-meta">Separe um tempo para cada matéria e faça pausas quando precisar.</p>
-          <div class="meta-resumo">
-            <span>Meta da semana</span>
-            <strong>6 horas</strong>
-          </div>
-        </section>
-
-        <section class="cartao foco">
-          <img src="img/foco/ritual-foco.jpg" alt="Mesa de estudo à noite com notebook, livros e papéis">
-          <div class="foco-texto">
-            <p class="rotulo">DICA DE FOCO</p>
-            <h2>Estude por 25 minutos</h2>
-            <p>Depois, faça uma pausa curta antes de continuar.</p>
-          </div>
-        </section>
-      </aside>
+      <section class="cartao metas" id="metas">
+        <h2>Metas</h2>
+        <p>Estudar 6 horas na semana</p>
+        <img class="foto-meta" src="img/foco/ritual-foco.jpg" alt="Mesa de estudo com notebook e livros">
+      </section>
     </div>
   </main>
-
-  <footer class="rodape">
-    <p>Organize a semana, respeite seu ritmo e siga em frente.</p>
-  </footer>
 </body>
 </html>
