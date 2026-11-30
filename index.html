@@ -6,104 +6,46 @@
   <meta name="description" content="Agenda de estudos com calendário, tarefas e metas.">
   <title>Agenda de estudos</title>
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topo">
-    <a class="marca" href="#inicio" aria-label="Agenda de estudos">
-      <span class="marca-simbolo">A</span>
-      <span>Agenda</span>
-    </a>
-
-    <nav class="navegacao" aria-label="Navegação principal">
+    <h1>Agenda de estudos</h1>
+    <nav aria-label="Seções da agenda">
       <a href="#calendario">Calendário</a>
       <a href="#tarefas">Tarefas</a>
       <a href="#metas">Metas</a>
     </nav>
   </header>
 
-  <main class="pagina" id="inicio">
-    <section class="destaque">
-      <div class="destaque-texto">
-        <h1>Agenda de estudos</h1>
-      </div>
-      <img class="foto-destaque" src="img/estudo/mesa-estudo.jpg" alt="Mesa com notebook, livro e plantas">
+  <main>
+    <img class="foto-principal" src="img/estudo/mesa-estudo.jpg" alt="Mesa com notebook, livro e plantas">
+
+    <section id="calendario">
+      <h2>Calendário</h2>
+      <ul class="lista-calendario">
+        <li><strong>Segunda:</strong> 08:00 — Biologia</li>
+        <li><strong>Terça:</strong> 14:00 — Matemática</li>
+        <li><strong>Quarta:</strong> 10:00 — História</li>
+        <li><strong>Quinta:</strong> 15:00 — Física</li>
+        <li><strong>Sexta:</strong> 09:00 — Revisão</li>
+      </ul>
     </section>
 
-    <section class="secao" id="calendario">
-      <div class="titulo-secao">
-        <h2>Calendário</h2>
-      </div>
-
-      <div class="calendario-grade">
-        <article class="dia">
-          <p class="dia-nome">Segunda</p>
-          <p class="dia-horario">08:00</p>
-          <p class="dia-materia">Biologia</p>
-        </article>
-        <article class="dia dia-especial">
-          <p class="dia-nome">Terça</p>
-          <p class="dia-horario">14:00</p>
-          <p class="dia-materia">Matemática</p>
-        </article>
-        <article class="dia">
-          <p class="dia-nome">Quarta</p>
-          <p class="dia-horario">10:00</p>
-          <p class="dia-materia">História</p>
-        </article>
-        <article class="dia">
-          <p class="dia-nome">Quinta</p>
-          <p class="dia-horario">15:00</p>
-          <p class="dia-materia">Física</p>
-        </article>
-        <article class="dia">
-          <p class="dia-nome">Sexta</p>
-          <p class="dia-horario">09:00</p>
-          <p class="dia-materia">Revisão</p>
-        </article>
-      </div>
+    <section id="tarefas">
+      <h2>Tarefas</h2>
+      <ul class="lista-tarefas">
+        <li><input type="checkbox" id="tarefa-biologia"><label for="tarefa-biologia">Revisar Biologia</label></li>
+        <li><input type="checkbox" id="tarefa-matematica"><label for="tarefa-matematica">Fazer exercícios de Matemática</label></li>
+        <li><input type="checkbox" id="tarefa-historia"><label for="tarefa-historia">Resumir História</label></li>
+        <li><input type="checkbox" id="tarefa-fisica"><label for="tarefa-fisica">Revisar Física</label></li>
+      </ul>
     </section>
 
-    <div class="colunas">
-      <section class="cartao tarefas" id="tarefas">
-        <div class="titulo-secao titulo-cartao">
-          <h2>Tarefas</h2>
-        </div>
-
-        <ul class="lista-tarefas">
-          <li class="item-tarefa">
-            <input type="checkbox" id="tarefa-biologia">
-            <label for="tarefa-biologia"><span>Revisar Biologia</span></label>
-          </li>
-          <li class="item-tarefa">
-            <input type="checkbox" id="tarefa-matematica">
-            <label for="tarefa-matematica"><span>Fazer exercícios de Matemática</span></label>
-          </li>
-          <li class="item-tarefa">
-            <input type="checkbox" id="tarefa-historia">
-            <label for="tarefa-historia"><span>Resumir História</span></label>
-          </li>
-          <li class="item-tarefa">
-            <input type="checkbox" id="tarefa-fisica">
-            <label for="tarefa-fisica"><span>Revisar Física</span></label>
-          </li>
-        </ul>
-
-        <div class="progresso-texto">
-          <span>Tarefas concluídas</span>
-          <span id="texto-progresso" aria-live="polite">0 de 4</span>
-        </div>
-        <div class="barra-progresso" role="progressbar" aria-label="Tarefas concluídas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-          <span id="barra-concluida"></span>
-        </div>
-      </section>
-
-      <section class="cartao metas" id="metas">
-        <h2>Metas</h2>
-        <p>Estudar 6 horas na semana</p>
-        <img class="foto-meta" src="img/foco/ritual-foco.jpg" alt="Mesa de estudo com notebook e livros">
-      </section>
-    </div>
+    <section id="metas">
+      <h2>Metas</h2>
+      <p>Estudar 6 horas na semana.</p>
+      <img class="foto-meta" src="img/foco/ritual-foco.jpg" alt="Mesa de estudo com notebook e livros">
+    </section>
   </main>
 </body>
 </html>

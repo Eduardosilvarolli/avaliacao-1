@@ -1,27 +1,26 @@
 # Agenda de estudos
 
-Um projeto simples para organizar a semana de estudos, acompanhar tarefas e lembrar metas. A página usa HTML, CSS e JavaScript sem bibliotecas ou dependências externas.
+Página simples para organizar calendário, tarefas e metas de estudo. Feita com HTML e CSS.
 
 **Repositório:** [Eduardosilvarolli/avaliacao-1](https://github.com/Eduardosilvarolli/avaliacao-1)
-**Workflow e padrão de commits:** [WORKFLOW.md](WORKFLOW.md)
+**Workflow:** [WORKFLOW.md](WORKFLOW.md)
 
-## O que a página faz
+## A página
 
-- Mostra um calendário semanal de estudos.
-- Permite marcar tarefas concluídas e atualizar o progresso.
-- Mostra uma meta semanal.
-- Salva as tarefas marcadas no navegador.
-- Se adapta a telas grandes e pequenas.
+- Calendário de segunda a sexta.
+- Lista de tarefas com caixas de seleção.
+- Uma meta semanal.
+- Duas fotos de estudo.
 
 ## Como abrir
 
-Não precisa instalar nada. Abra `index.html` no navegador ou rode este comando na pasta do projeto:
+Abra `index.html` no navegador. Também é possível iniciar um servidor na pasta do projeto:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Depois, acesse `http://localhost:8000`. As tarefas ficam salvas no navegador atual; limpar os dados do site reinicia as marcações.
+Depois, acesse `http://localhost:8000`.
 
 ## Arquivos
 
@@ -30,7 +29,6 @@ Depois, acesse `http://localhost:8000`. As tarefas ficam salvas no navegador atu
 ├── .gitignore
 ├── index.html
 ├── style.css
-├── script.js
 ├── img/
 │   ├── estudo/
 │   │   └── mesa-estudo.jpg
@@ -42,22 +40,22 @@ Depois, acesse `http://localhost:8000`. As tarefas ficam salvas no navegador atu
 
 ## Créditos das fotos
 
-As duas imagens do site são fotografias reais do Unsplash, não imagens geradas por IA. Foram redimensionadas para carregar mais rápido. A licença do Unsplash permite o uso gratuito; a atribuição abaixo é uma forma de dar crédito aos fotógrafos.
+As duas imagens são fotos reais do Unsplash, não imagens geradas por IA. Foram redimensionadas para o projeto.
 
-- Foto da mesa de estudo: [feey — “A laptop, book, and plants on a clean desk”](https://unsplash.com/photos/a-laptop-book-and-plants-on-a-clean-desk-i3_R7aUWMqY).
-- Foto do estudo à noite: [Yen Vu — “Desk with laptop, books, and papers at night”](https://unsplash.com/photos/desk-with-laptop-books-and-papers-at-night-UlHSF20AHu0).
+- Mesa de estudo: [feey](https://unsplash.com/photos/a-laptop-book-and-plants-on-a-clean-desk-i3_R7aUWMqY).
+- Estudo à noite: [Yen Vu](https://unsplash.com/photos/desk-with-laptop-books-and-papers-at-night-UlHSF20AHu0).
 - [Licença do Unsplash](https://unsplash.com/license).
 
 ## Como revisar mudanças
 
-Antes de integrar uma branch de trabalho, atualize e compare as mudanças com `main`:
+Antes de integrar uma branch, atualize e compare com `main`:
 
 ```bash
 git fetch origin
-git diff --stat origin/main...HEAD
+git diff --stat --find-renames origin/main...HEAD
 git diff --find-renames origin/main...HEAD
 ```
 
-Leia o diff, confira se as imagens referenciadas existem, abra a página no computador e no celular e teste marcar e desmarcar uma tarefa. No fim, rode `git diff --check` para procurar erros simples de espaçamento.
+Leia as mudanças, confira os caminhos das imagens e abra a página no computador e no celular. Rode `git diff --check` para procurar erros simples de espaçamento.
 
-Na comparação feita nesta atividade, `maintenance/organizar-imagens` foi comparada com `origin/main`. O diff mostrou um `.gitignore` novo, os tipos de commit atualizados em `WORKFLOW.md`, as duas fotos reconhecidas como renomes para subpastas e uma pequena mudança de texto no rodapé do `index.html`. Use `--find-renames` para conferir que as fotos foram movidas, e não apagadas e adicionadas de novo.
+Nesta atividade, a branch `maintenance/organizar-imagens` foi comparada com `origin/main`. O diff mostrou o `.gitignore`, as duas fotos movidas para subpastas e uma pequena mudança de texto. O comando com `--find-renames` confirmou que as fotos foram movidas, não apagadas e adicionadas de novo.
